@@ -1,0 +1,57 @@
+[package]
+name = "jhenhuajing"
+version = "3.7.63"
+edition = "2021"
+
+[lib]
+name = "jhenhuajing"
+path = "src/lib.rs"
+
+[[bin]]
+name = "jhenhuajing"
+path = "src/main.rs"
+
+[[bin]]
+name = "jhenhuajing-doc"
+path = "src/bin/doc.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+raw-window-handle = "0.6"
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+egui = "0.29"
+glow = "0.14"
+egui_glow = "0.29"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp", "ico", "tiff", "tga", "dds", "hdr", "exr", "pnm", "ff", "qoi"] }
+kamadak-exif = "0.6"
+quick-xml = "0.42"
+walkdir = "2"
+chrono = "0.4"
+dirs = "6"
+flate2 = "1"
+rusqlite = { version = "0.41", features = ["bundled"], optional = true }
+pinyin = "0.11.0"
+jpeg-decoder = "0.3"
+jxl-oxide = { version = "0.12.6", features = ["image"] }
+arboard = "3"
+ab_glyph = "0.2.32"
+fontdb = { version = "0.23", default-features = false, features = ["std", "fs"] }
+sha2 = "0.10"
+hex = "0.4"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls", "json"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.52", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_System_Ole", "Win32_System_Com", "Win32_System_Memory", "Win32_System_DataExchange", "Win32_System_Threading", "Win32_Graphics_Gdi"] }
+
+[features]
+# v30.18：資料夾／關鍵字／評分索引是搜尋與統計的基礎，改成預設編進來。
+# vendor/ 內已有 rusqlite + libsqlite3-sys，離線編譯實測通過。
+default = ["catalog"]
+catalog = ["dep:rusqlite"]
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

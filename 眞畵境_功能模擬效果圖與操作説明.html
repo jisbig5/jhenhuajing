@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>眞畵境 · 功能模擬效果圖與操作説明</title>
+<style>
+:root{
+  --warm:#a9714b; --warm-soft:#dcc9b8; --warm-line:#c9a887;
+  --cool:#4e7097; --cool-soft:#ccd6e0; --cool-line:#9db0c4;
+  --ink:#1f2328; --ink2:#555c66; --weak:#8b929b;
+  --paper:#fff; --bg:#f5f5f3; --line:#e3e3e1;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;
+  font-size:14px;line-height:1.7}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 28px 80px}
+h1{font-size:26px;font-weight:600;margin:0 0 6px}
+h2{font-size:19px;font-weight:600;margin:44px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+h3{font-size:15px;font-weight:600;margin:26px 0 8px}
+p{margin:8px 0}
+.sub{color:var(--ink2);margin:0 0 18px}
+.note{background:#fffdf5;border:1px solid #e8dfbf;border-radius:8px;padding:12px 16px;color:#6b5b32;margin:14px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:16px 0}
+.cap{color:var(--ink2);font-size:13px;margin-top:10px}
+code{background:#f0f0ee;border-radius:4px;padding:1px 6px;font-family:Consolas,Monaco,monospace;font-size:13px}
+
+/* ---------- 软件窗口外壳 ---------- */
+.win{border:1px solid #cfcfcd;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.win-title{height:30px;background:#f0f0ee;border-bottom:1px solid #dededc;display:flex;align-items:center;padding:0 12px;gap:7px;color:var(--ink2);font-size:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:#d8d8d6}
+.win-title .spacer{flex:1}
+.win-title .ctl{color:var(--weak)}
+
+/* 主标签 */
+.main-tabs{display:flex;gap:2px;background:#f7f7f5;border-bottom:1px solid #e6e6e4;padding:0 12px;height:36px;align-items:flex-end}
+.main-tabs span{padding:7px 16px;font-size:13px;color:var(--ink2);border:1px solid transparent;border-bottom:0;border-radius:7px 7px 0 0}
+.main-tabs span.on{background:#fff;border-color:#e0e0de;color:var(--ink);font-weight:600}
+
+/* ribbon */
+.ribbon{display:flex;gap:26px;align-items:center;height:62px;padding:0 18px;background:#fff;border-bottom:1px solid #e6e6e4;overflow:hidden}
+.rgroup{display:flex;flex-direction:column;gap:5px;min-width:0}
+.rgroup b{font-size:11px;color:var(--weak);font-weight:400}
+.rbtns{display:flex;gap:8px}
+.rbtn{border:1px solid #e5e5e3;border-radius:6px;padding:5px 10px;font-size:12px;color:var(--ink2);background:#fafafa;white-space:nowrap}
+.rbtn.hi{border-color:var(--cool-line);color:var(--cool);background:#f4f7fa}
+.brick{width:7px;height:26px;background:repeating-linear-gradient(0deg,#d9c7b4 0 3px,#eadfd3 3px 6px);border-radius:2px;margin-left:auto}
+
+/* 双视窗 */
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#e6e6e4;height:392px}
+.pane{background:#fff;display:flex;flex-direction:column;min-width:0;padding:0 0 12px}
+.pane.left.active{--a:var(--warm);--s:var(--warm-soft);--l:var(--warm-line);--stripe:rgba(169,113,75,.11);--onink:#fff}
+.pane.right.idle{--a:var(--cool);--s:var(--cool-soft);--l:var(--cool-line);--stripe:rgba(78,112,151,.10);--onink:var(--ink)}
+.ptabs{display:flex;gap:5px;padding:9px 10px 7px;align-items:center}
+.ptab{padding:4px 11px;border-radius:5px 5px 0 0;font-size:12px;background:var(--s);color:var(--ink);white-space:nowrap;border:1px solid var(--l);border-bottom:0}
+.ptab.on{background:var(--a);color:var(--onink);font-weight:600}
+.ptab.mini{background:transparent;border:0;color:var(--weak);padding:4px 5px}
+.addr{margin:0 10px;height:28px;border-radius:5px;background:var(--a);color:var(--onink);display:flex;align-items:center;gap:7px;padding:0 10px;font-size:12px;overflow:hidden;white-space:nowrap}
+.idle .addr{background:var(--s);color:var(--ink)}
+.addr .seg{opacity:.95}
+.addr .arw{opacity:.75}
+.addr .caret{margin-left:auto;background:rgba(255,255,255,.35);border-radius:3px;padding:0 5px}
+.idle .addr .caret{background:rgba(255,255,255,.6)}
+.colhead{display:grid;grid-template-columns:2fr 1fr .8fr;margin:8px 10px 0;background:var(--a);color:var(--onink);font-size:11px;border-radius:4px 4px 0 0}
+.idle .colhead{background:var(--s);color:var(--ink)}
+.colhead span{padding:5px 9px;border-right:1px solid rgba(255,255,255,.25)}
+.colhead span:last-child{border-right:0}
+.rows{margin:0 10px;flex:1;overflow:hidden}
+.row{display:grid;grid-template-columns:2fr 1fr .8fr;align-items:center;height:31px;font-size:12px;color:var(--ink);border-bottom:1px solid #f0f0ee}
+.row:nth-child(odd){background:var(--stripe)}
+.row.sel{background:rgba(255,255,255,.9);outline:1px solid var(--l);outline-offset:-1px}
+.row span{padding:0 9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.row .nm::before{content:"";display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--a);opacity:.65;margin-right:8px;vertical-align:-1px}
+.idle .row .nm::before{background:var(--s)}
+.row .dim{color:var(--weak)}
+
+/* 图例 */
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-size:13px;color:var(--ink2)}
+.legend i{display:inline-block;width:18px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* ---------- 导览画布 ---------- */
+.nav{border:1px solid #cfcfcd;border-radius:10px;overflow:hidden;background:#f6f5f2;position:relative;height:430px}
+.nav-hint{height:32px;background:#fff;border-bottom:1px solid #e6e6e4;display:flex;align-items:center;gap:14px;padding:0 14px;font-size:12px;color:var(--ink2);flex-wrap:hidden}
+.nav-hint b{color:var(--ink);font-weight:600}
+.canvas{position:absolute;inset:32px 0 0 0;background-image:linear-gradient(#e9e8e4 1px,transparent 1px),linear-gradient(90deg,#e9e8e4 1px,transparent 1px);background-size:28px 28px}
+.gbox{position:absolute;border:1px dashed #b9ada0;border-radius:12px;background:rgba(255,255,255,.42)}
+.gbox .gt{position:absolute;top:-10px;left:14px;background:#f6f5f2;padding:1px 9px;border:1px solid #b9ada0;border-radius:10px;font-size:11px;color:#7c6b59}
+.ntile{position:absolute;width:152px;height:56px;background:#fff;border:1px solid #e0ded9;border-left:4px solid var(--a);border-radius:8px;padding:8px 10px;box-shadow:0 2px 5px rgba(0,0,0,.05)}
+.ntile .nt{font-size:12px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ntile .ns{font-size:10px;color:var(--weak);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ntile .lab{position:absolute;top:-8px;right:8px;background:var(--a);color:#fff;border-radius:8px;font-size:10px;padding:1px 6px}
+.ntile.warm{--a:var(--warm)} .ntile.cool{--a:var(--cool)}
+.ntile.hot{outline:2px solid var(--warm);outline-offset:2px}
+.edges{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mini{position:absolute;right:14px;bottom:14px;width:132px;height:80px;background:rgba(255,255,255,.92);border:1px solid #cfcfcd;border-radius:6px;padding:6px}
+.mini i{display:block;height:7px;border-radius:2px;background:#c9c5bb;margin:5px 4px}
+.mini .vp{position:absolute;inset:12px 20px 18px 12px;border:1px solid var(--cool);background:rgba(78,112,151,.08)}
+.nav-foot{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border:1px solid #e0ded9;border-radius:6px;padding:7px 11px;font-size:11px;color:var(--ink2)}
+
+/* ---------- 说明 ---------- */
+table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;font-size:13px}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#f7f7f5;font-weight:600;white-space:nowrap}
+td:first-child{white-space:nowrap;color:var(--ink2)}
+ul,ol{margin:8px 0 8px 6px;padding-left:22px}
+li{margin:5px 0}
+.k{display:inline-block;min-width:112px;color:var(--ink);font-weight:600}
+.tag{display:inline-block;background:#eef3f8;color:var(--cool);border-radius:4px;padding:0 7px;font-size:12px;margin-right:6px}
+.tag.w{background:#f8f0e8;color:var(--warm)}
+.foot{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--weak);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>眞畵境 · 功能模擬效果圖與操作説明</h1>
+<p class="sub">依 current 源碼的實際配色與交互繪製 · 2026-12-03 · 模擬示意圖，非實機截圖，最終以編譯後畫面為準</p>
+
+<div class="note"><b>一句話記住：</b>主葉是「快速到達」的入口，導覽是「看清關係」的關係圖；兩者共用同一張主頁皮膚，但數據各自獨立（<code>doc_home_*</code> 對 <code>doc_nav_*</code>），都只存引用、不碰磁碟檔案。</div>
+
+<h2>一、檔案模式主介面（雙視窗）</h2>
+<div class="win">
+  <div class="win-title"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span style="margin-left:10px">眞畵境 · 檔案</span><span class="spacer"></span><span class="ctl">─　□　×</span></div>
+  <div class="main-tabs"><span class="on">主葉</span><span>導覽</span><span>浏覽</span><span>會話</span></div>
+  <div class="ribbon">
+    <div class="rgroup"><b>檔案</b><div class="rbtns"><span class="rbtn">新增資料夾</span><span class="rbtn">改名</span></div></div>
+    <div class="rgroup"><b>檢視</b><div class="rbtns"><span class="rbtn">詳細資料</span><span class="rbtn">清單</span></div></div>
+    <div class="rgroup"><b>排序</b><div class="rbtns"><span class="rbtn">名稱 ↑</span><span class="rbtn">時間</span></div></div>
+    <div class="rgroup"><b>分裝箱</b><div class="rbtns"><span class="rbtn">歸檔</span><span class="rbtn">隱藏</span></div></div>
+    <div class="rgroup"><b>壓縮 · 方案速選</b><div class="rbtns"><span class="rbtn hi">方案一</span><span class="rbtn hi">方案二</span></div></div>
+    <div class="brick"></div>
+  </div>
+  <div class="dual">
+    <div class="pane left active">
+      <div class="ptabs"><span class="ptab on">剪切板</span><span class="ptab">參考圖</span><span class="ptab mini">＋</span></div>
+      <div class="addr"><span class="seg">本機</span><span class="arw">›</span><span class="seg">D:</span><span class="arw">›</span><span class="seg">素材</span><span class="arw">›</span><span class="seg">剪切板</span><span class="caret">▼</span></div>
+      <div class="colhead"><span>名稱</span><span>修改時間</span><span>大小</span></div>
+      <div class="rows">
+        <div class="row sel"><span class="nm">2026-剪貼.png</span><span class="dim">12-03 14:22</span><span class="dim">1.2 MB</span></div>
+        <div class="row"><span class="nm">色彩備忘.md</span><span class="dim">12-02 09:10</span><span class="dim">8 KB</span></div>
+        <div class="row"><span class="nm">舊版備份</span><span class="dim">11-28 17:41</span><span class="dim">—</span></div>
+        <div class="row"><span class="nm">螢幕截圖 03.png</span><span class="dim">12-03 15:07</span><span class="dim">860 KB</span></div>
+        <div class="row"><span class="nm">參考連結.txt</span><span class="dim">12-01 11:36</span><span class="dim">2 KB</span></div>
+      </div>
+    </div>
+    <div class="pane right idle">
+      <div class="ptabs"><span class="ptab on">字型庫</span><span class="ptab">導出</span><span class="ptab mini">＋</span></div>
+      <div class="addr"><span class="seg">本機</span><span class="arw">›</span><span class="seg">D:</span><span class="arw">›</span><span class="seg">字型</span><span class="arw">›</span><span class="seg">保存</span><span class="caret">▼</span></div>
+      <div class="colhead"><span>名稱</span><span>修改時間</span><span>大小</span></div>
+      <div class="rows">
+        <div class="row"><span class="nm">思源黑體.otf</span><span class="dim">11-20 10:15</span><span class="dim">16 MB</span></div>
+        <div class="row sel"><span class="nm">霞鶩文楷.ttf</span><span class="dim">12-01 19:02</span><span class="dim">9.4 MB</span></div>
+        <div class="row"><span class="nm">字形替換表.json</span><span class="dim">12-03 08:44</span><span class="dim">14 KB</span></div>
+        <div class="row"><span class="nm">備用字體</span><span class="dim">11-18 13:20</span><span class="dim">—</span></div>
+        <div class="row"><span class="nm">授權說明.pdf</span><span class="dim">11-18 13:21</span><span class="dim">320 KB</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="legend">
+  <span><i style="background:var(--warm)"></i>左欄固定暖棕</span>
+  <span><i style="background:var(--warm-soft)"></i>左欄未激活（同色相淡化）</span>
+  <span><i style="background:var(--cool)"></i>右欄固定藍</span>
+  <span><i style="background:var(--cool-soft)"></i>右欄未激活（同色相淡化）</span>
+</div>
+<p class="cap"><b>配色規律（全軟件統一）：</b>色相只跟欄位不跟激活——左欄永遠暖棕、右欄永遠藍。激活＝原色飽和、白色字；未激活＝同色相提亮降飽和、深色字。點欄內任意控件先切作用欄，飽和↔淡即「顏色對換」。瀏覽標籤、地址欄、列標題、框線、斑馬線全部照此規律；斑馬線按資料行計數（分組頭不算），圖示磚也交替鋪。</p>
+
+<h2>二、導覽畫布</h2>
+<div class="nav">
+  <div class="nav-hint"><b>導覽</b><span>空白拖曳＝平移</span><span>滾輪＝縮放</span><span>Shift＋拖＝框選成組</span><span>從磚右緣拖＝連線</span><span>Ctrl+K＝標籤瞬跳</span><span>Esc＝退出</span></div>
+  <div class="canvas">
+    <svg class="edges" viewBox="0 0 1180 398" preserveAspectRatio="none">
+      <path d="M300 96 C360 96 360 190 420 190" fill="none" stroke="#9db0c4" stroke-width="1.5" marker-end="url(#ar)"/>
+      <path d="M300 96 C360 96 360 300 690 300" fill="none" stroke="#c9a887" stroke-width="1.5" marker-end="url(#ar)"/>
+      <path d="M570 190 C640 190 640 300 690 300" fill="none" stroke="#9db0c4" stroke-width="1.5" marker-end="url(#ar)"/>
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round"/></marker></defs>
+    </svg>
+
+    <div class="gbox" style="left:30px;top:36px;width:290px;height:132px"><span class="gt">採集與整理</span></div>
+    <div class="gbox" style="left:400px;top:132px;width:290px;height:224px"><span class="gt">字型工作流</span></div>
+
+    <div class="ntile warm hot" style="left:44px;top:68px"><span class="lab">jc</span><div class="nt">剪切板</div><div class="ns">D:\素材\剪切板</div></div>
+    <div class="ntile warm" style="left:44px;top:132px"><span class="lab">ck</span><div class="nt">參考圖</div><div class="ns">D:\素材\參考圖</div></div>
+    <div class="ntile cool" style="left:412px;top:162px"><span class="lab">zx</span><div class="nt">字型庫</div><div class="ns">D:\字型\保存</div></div>
+    <div class="ntile cool" style="left:412px;top:228px"><span class="lab">gh</span><div class="nt">字形替換表</div><div class="ns">D:\字型\字形替換表.json</div></div>
+    <div class="ntile warm" style="left:690px;top:272px"><span class="lab">dc</span><div class="nt">導出成品</div><div class="ns">D:\字型\導出</div></div>
+
+    <div class="mini"><div class="vp"></div><i style="width:56px"></i><i style="width:80px"></i><i style="width:40px"></i></div>
+    <div class="nav-foot">懸停預覽 · 空格釘住 · ←→ 連播 · Alt+拖 複製引用</div>
+  </div>
+</div>
+<p class="cap">導覽只存路徑引用，不搬動檔案。格子框是畫布上的視覺分組；連線可標「關聯／派生／引用／替代／被取代」語義。與多欄雙向聯動：多欄鑽到新目錄會自動補磚，點磚可把多欄定位過去。</p>
+
+<h2>三、操作説明</h2>
+
+<h3>1. 主葉（檔案首頁）</h3>
+<table>
+<tr><th>動作</th><th>效果</th></tr>
+<tr><td>雙擊收藏夾磚</td><td>進入瀏覽，查看該收藏夾的內容</td></tr>
+<tr><td>單擊磁碟／常用資料夾</td><td>直接定位到該目錄開始瀏覽</td></tr>
+<tr><td>右鍵空白 → 新建盒子</td><td>建一個分類盒子；可改名、摺疊、鎖定、刪除（只刪盒子，不刪收藏）</td></tr>
+<tr><td>拖磚進盒子</td><td>把收藏引用歸類；拖到左右邊緣可翻頁</td></tr>
+<tr><td>Ctrl+Alt+W</td><td>跨盒子快速搜尋</td></tr>
+<tr><td>設定 → 主頁</td><td>壁紙、盒子、動畫特效等設定都在這裡，主葉上沒有設定按鈕</td></tr>
+</table>
+
+<h3>2. 導覽（無限畫布）</h3>
+<table>
+<tr><th>動作</th><th>效果</th></tr>
+<tr><td>Ctrl+G / 主葉右鍵</td><td>進入導覽；Esc 或切換主標籤退出，進出自動清瞬態</td></tr>
+<tr><td>空白拖曳 / 滾輪</td><td>平移畫布 / 縮放；Alt+滾輪為臨時縮放</td></tr>
+<tr><td>拖磚 / Alt+拖</td><td>搬位置（鬆手自動對齊）/ 複製一顆引用磚，原磚不動</td></tr>
+<tr><td>從磚右緣圓點拖</td><td>拉連線到另一顆磚；拖到空白會先新建磚再連上</td></tr>
+<tr><td>Shift＋空白拖</td><td>框選多顆磚，鬆手自動框成一個格子組；框選後拖曳整組一起動</td></tr>
+<tr><td>懸停 / 空格 / ←→</td><td>內容預覽 / 釘住預覽 / 同組磚連播</td></tr>
+<tr><td>Ctrl+K</td><td>標籤瞬跳：按首字、再按末字，候选砖右上角出字母，按字母跳過去</td></tr>
+<tr><td>Ctrl+Shift+K</td><td>Visit 版瞬跳：辦完事按 Esc 自動回原視角</td></tr>
+<tr><td>右鍵（四種）</td><td>空白：新增磚／格子框／重置視角；磚：定位／開啟／換色／錨點／排列；格子框標題：摺疊／鎖定／改名／刪除框；連線：改語義／刪除</td></tr>
+</table>
+
+<h3>3. 雙視窗與多欄</h3>
+<ul>
+<li>點欄內<b>任意控件</b>都會先切作用欄；兩欄顏色隨之「飽和↔淡」對換。</li>
+<li>地址欄分段可點跳轉，<code>▼</code> 下拉選磁碟；只有地址欄的 <code>▦</code> 會跳去浏覽區，其餘入口都是投餵型。</li>
+<li>搜尋框篩選所有欄但不改資料來源；每欄獨立滾動，末欄再點 link 會左移一格。</li>
+<li> Folder 行是精確落點，來源行不登記；支援多重排序、列寬拖動、分組、列漏斗、自然排序與視圖記憶。</li>
+<li>分裝箱與壓縮案在 Ribbon；「方案速選」是壓縮的第 6 子葉；按鈕既是拖放落點，拖哪顆就按哪份壓。</li>
+</ul>
+
+<h3>4. 收藏、盒子、會話（三份隔離）</h3>
+<ul>
+<li><span class="tag w">主葉</span><code>doc_home_favs</code>　<span class="tag">Ribbon</span><code>doc_groups</code>　<span class="tag">菜單</span><code>doc_addr_favs</code> —— 三者互不讀寫。</li>
+<li>盒子＝主葉的分類容器；分裝箱＝檔案模式的歸檔功能；兩者不是同一個東西。</li>
+<li>會話只有一份 <code>cfg.doc_sessions</code>：菜單負責管理，Ribbon 打 <code>pinned=true</code> 投影；只由右鍵儲存；回收桶最多 5 份。</li>
+<li><code>Ctrl+Shift+T</code> 管理會話。軟體內「頁」一律顯示為「葉」。</li>
+</ul>
+
+<h3>5. 快速鍵一覽</h3>
+<table>
+<tr><th>按鍵</th><th>功能</th><th>按鍵</th><th>功能</th></tr>
+<tr><td><span class="k">Ctrl+G</span></td><td>進出導覽</td><td><span class="k">Ctrl+K</span></td><td>標籤瞬跳</td></tr>
+<tr><td><span class="k">Ctrl+Shift+K</span></td><td>Visit 瞬跳</td><td><span class="k">Ctrl+Alt+W</span></td><td>跨盒搜尋</td></tr>
+<tr><td><span class="k">Ctrl+Shift+T</span></td><td>管理會話</td><td><span class="k">空格</span></td><td>釘住預覽</td></tr>
+<tr><td><span class="k">← / →</span></td><td>同組連播</td><td><span class="k">Alt+拖</span></td><td>複製導覽磚</td></tr>
+<tr><td><span class="k">Shift+拖</span></td><td>框選成組</td><td><span class="k">Esc</span></td><td>退出／取消</td></tr>
+</table>
+
+<div class="foot">
+本圖依 2026-12-03 源碼功能繪製：雙視窗左暖棕／右藍、激活飽和未激活淡、斑馬線同規律、導覽格子框與連線、三份收藏隔離。模擬圖中的檔名與路徑僅為示例，不代表真實資料。<br>
+最高相容性鐵律：離開眞畵境後，所有檔案必須原樣不受影響 —— 組織資訊只存引用，不建私有庫、不改檔案本體。
+</div>
+
+</div>
+</body>
+</html>

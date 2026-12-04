@@ -1,0 +1,1752 @@
+[
+ {
+  "index": "001",
+  "kanji": "撫子",
+  "romaji": "NADESHIKO",
+  "hex": "DC9FB4",
+  "cmyk": "002043003000"
+ },
+ {
+  "index": "002",
+  "kanji": "紅梅",
+  "romaji": "KOHBAI",
+  "hex": "E16B8C",
+  "cmyk": "000073024000"
+ },
+ {
+  "index": "003",
+  "kanji": "蘇芳",
+  "romaji": "SUOH",
+  "hex": "8E354A",
+  "cmyk": "051093058010"
+ },
+ {
+  "index": "004",
+  "kanji": "退紅",
+  "romaji": "TAIKOH",
+  "hex": "F8C3CD",
+  "cmyk": "000031009000"
+ },
+ {
+  "index": "005",
+  "kanji": "一斥染",
+  "romaji": "IKKONZOME",
+  "hex": "F4A7B9",
+  "cmyk": "000048015000"
+ },
+ {
+  "index": "006",
+  "kanji": "桑染",
+  "romaji": "KUWAZOME",
+  "hex": "64363C",
+  "cmyk": "069086065035"
+ },
+ {
+  "index": "007",
+  "kanji": "桃",
+  "romaji": "MOMO",
+  "hex": "F596AA",
+  "cmyk": "000055019000"
+ },
+ {
+  "index": "008",
+  "kanji": "苺",
+  "romaji": "ICHIGO",
+  "hex": "B5495B",
+  "cmyk": "002070038030"
+ },
+ {
+  "index": "009",
+  "kanji": "薄紅",
+  "romaji": "USUBENI",
+  "hex": "E87A90",
+  "cmyk": "000064026000"
+ },
+ {
+  "index": "010",
+  "kanji": "今様",
+  "romaji": "IMAYOH",
+  "hex": "D05A6E",
+  "cmyk": "000075038020"
+ },
+ {
+  "index": "011",
+  "kanji": "中紅",
+  "romaji": "NAKABENI",
+  "hex": "DB4D6D",
+  "cmyk": "005083040000"
+ },
+ {
+  "index": "012",
+  "kanji": "桜",
+  "romaji": "SAKURA",
+  "hex": "FEDFE1",
+  "cmyk": "000017006000"
+ },
+ {
+  "index": "013",
+  "kanji": "梅鼠",
+  "romaji": "UMENEZUMI",
+  "hex": "9E7A7A",
+  "cmyk": "048059049000"
+ },
+ {
+  "index": "014",
+  "kanji": "韓紅花",
+  "romaji": "KARAKURENAI",
+  "hex": "D0104C",
+  "cmyk": "015098061000"
+ },
+ {
+  "index": "015",
+  "kanji": "燕脂",
+  "romaji": "ENJI",
+  "hex": "9F353A",
+  "cmyk": "042093068006"
+ },
+ {
+  "index": "016",
+  "kanji": "紅",
+  "romaji": "KURENAI",
+  "hex": "CB1B45",
+  "cmyk": "000100065010"
+ },
+ {
+  "index": "017",
+  "kanji": "鴇",
+  "romaji": "TOKI",
+  "hex": "EEA9A9",
+  "cmyk": "002045027000"
+ },
+ {
+  "index": "018",
+  "kanji": "長春",
+  "romaji": "CYOHSYUN",
+  "hex": "BF6766",
+  "cmyk": "025070053000"
+ },
+ {
+  "index": "019",
+  "kanji": "深緋",
+  "romaji": "KOKIAKE",
+  "hex": "86473F",
+  "cmyk": "054075065014"
+ },
+ {
+  "index": "020",
+  "kanji": "桜鼠",
+  "romaji": "SAKURANEZUMI",
+  "hex": "B19693",
+  "cmyk": "034046039000"
+ },
+ {
+  "index": "021",
+  "kanji": "甚三紅",
+  "romaji": "JINZAMOMI",
+  "hex": "EB7A77",
+  "cmyk": "000065046000"
+ },
+ {
+  "index": "022",
+  "kanji": "小豆",
+  "romaji": "AZUKI",
+  "hex": "954A45",
+  "cmyk": "048078066010"
+ },
+ {
+  "index": "023",
+  "kanji": "蘇芳香",
+  "romaji": "SUOHKOH",
+  "hex": "A96360",
+  "cmyk": "042070058001"
+ },
+ {
+  "index": "024",
+  "kanji": "赤紅",
+  "romaji": "AKABENI",
+  "hex": "CB4042",
+  "cmyk": "015085068000"
+ },
+ {
+  "index": "025",
+  "kanji": "真朱",
+  "romaji": "SHINSYU",
+  "hex": "AB3B3A",
+  "cmyk": "035085070002"
+ },
+ {
+  "index": "026",
+  "kanji": "灰桜",
+  "romaji": "HAIZAKURA",
+  "hex": "D7C4BB",
+  "cmyk": "002012012010"
+ },
+ {
+  "index": "027",
+  "kanji": "栗梅",
+  "romaji": "KURIUME",
+  "hex": "904840",
+  "cmyk": "050078068013"
+ },
+ {
+  "index": "028",
+  "kanji": "海老茶",
+  "romaji": "EBICHA",
+  "hex": "734338",
+  "cmyk": "055077068027"
+ },
+ {
+  "index": "029",
+  "kanji": "銀朱",
+  "romaji": "GINSYU",
+  "hex": "C73E3A",
+  "cmyk": "016086070000"
+ },
+ {
+  "index": "030",
+  "kanji": "黒鳶",
+  "romaji": "KUROTOBI",
+  "hex": "554236",
+  "cmyk": "071074069041"
+ },
+ {
+  "index": "031",
+  "kanji": "紅鳶",
+  "romaji": "BENITOBI",
+  "hex": "994639",
+  "cmyk": "045082072011"
+ },
+ {
+  "index": "032",
+  "kanji": "曙",
+  "romaji": "AKEBONO",
+  "hex": "F19483",
+  "cmyk": "000057047000"
+ },
+ {
+  "index": "033",
+  "kanji": "紅樺",
+  "romaji": "BENIKABA",
+  "hex": "B54434",
+  "cmyk": "035087079001"
+ },
+ {
+  "index": "034",
+  "kanji": "水がき",
+  "romaji": "MIZUGAKI",
+  "hex": "B9887D",
+  "cmyk": "030054046000"
+ },
+ {
+  "index": "035",
+  "kanji": "珊瑚朱",
+  "romaji": "SANGOSYU",
+  "hex": "F17C67",
+  "cmyk": "000065058000"
+ },
+ {
+  "index": "036",
+  "kanji": "紅檜皮",
+  "romaji": "BENIHIWADA",
+  "hex": "884C3A",
+  "cmyk": "052074070018"
+ },
+ {
+  "index": "037",
+  "kanji": "猩猩緋",
+  "romaji": "SYOJYOHI",
+  "hex": "E83015",
+  "cmyk": "000089079000"
+ },
+ {
+  "index": "038",
+  "kanji": "鉛丹",
+  "romaji": "ENTAN",
+  "hex": "D75455",
+  "cmyk": "000072063007"
+ },
+ {
+  "index": "039",
+  "kanji": "芝翫茶",
+  "romaji": "SHIKANCHA",
+  "hex": "B55D4C",
+  "cmyk": "037072068000"
+ },
+ {
+  "index": "040",
+  "kanji": "檜皮",
+  "romaji": "HIWADA",
+  "hex": "854836",
+  "cmyk": "049073070018"
+ },
+ {
+  "index": "041",
+  "kanji": "柿渋",
+  "romaji": "KAKISHIBU",
+  "hex": "A35E47",
+  "cmyk": "043072071004"
+ },
+ {
+  "index": "042",
+  "kanji": "緋",
+  "romaji": "AKE",
+  "hex": "CC543A",
+  "cmyk": "017079074000"
+ },
+ {
+  "index": "043",
+  "kanji": "鳶",
+  "romaji": "TOBI",
+  "hex": "724832",
+  "cmyk": "058073070026"
+ },
+ {
+  "index": "044",
+  "kanji": "紅緋",
+  "romaji": "BENIHI",
+  "hex": "F75C2F",
+  "cmyk": "000075074000"
+ },
+ {
+  "index": "045",
+  "kanji": "栗皮茶",
+  "romaji": "KURIKAWACHA",
+  "hex": "6A4028",
+  "cmyk": "058074072030"
+ },
+ {
+  "index": "046",
+  "kanji": "弁柄",
+  "romaji": "BENGARA",
+  "hex": "9A5034",
+  "cmyk": "044074075012"
+ },
+ {
+  "index": "047",
+  "kanji": "照柿",
+  "romaji": "TERIGAKI",
+  "hex": "C46243",
+  "cmyk": "024072072000"
+ },
+ {
+  "index": "048",
+  "kanji": "江戸茶",
+  "romaji": "EDOCHA",
+  "hex": "AF5F3C",
+  "cmyk": "038070071003"
+ },
+ {
+  "index": "049",
+  "kanji": "洗朱",
+  "romaji": "ARAISYU",
+  "hex": "FB966E",
+  "cmyk": "000054056000"
+ },
+ {
+  "index": "050",
+  "kanji": "百塩茶",
+  "romaji": "MOMOSHIOCHA",
+  "hex": "724938",
+  "cmyk": "061070068025"
+ },
+ {
+  "index": "051",
+  "kanji": "唐茶",
+  "romaji": "KARACHA",
+  "hex": "B47157",
+  "cmyk": "038064065000"
+ },
+ {
+  "index": "052",
+  "kanji": "ときがら茶",
+  "romaji": "TOKIGARACHA",
+  "hex": "DB8E71",
+  "cmyk": "010055057000"
+ },
+ {
+  "index": "053",
+  "kanji": "黄丹",
+  "romaji": "OHNI",
+  "hex": "F05E1C",
+  "cmyk": "000072090000"
+ },
+ {
+  "index": "054",
+  "kanji": "纁",
+  "romaji": "SOHI",
+  "hex": "ED784A",
+  "cmyk": "000065073000"
+ },
+ {
+  "index": "055",
+  "kanji": "遠州茶",
+  "romaji": "ENSYUCHA",
+  "hex": "CA7853",
+  "cmyk": "021064067000"
+ },
+ {
+  "index": "056",
+  "kanji": "樺茶",
+  "romaji": "KABACHA",
+  "hex": "B35C37",
+  "cmyk": "036072076002"
+ },
+ {
+  "index": "057",
+  "kanji": "焦茶",
+  "romaji": "KOGECHA",
+  "hex": "563F2E",
+  "cmyk": "068073071040"
+ },
+ {
+  "index": "058",
+  "kanji": "赤香",
+  "romaji": "AKAKOH",
+  "hex": "E3916E",
+  "cmyk": "005055060000"
+ },
+ {
+  "index": "059",
+  "kanji": "雀茶",
+  "romaji": "SUZUMECHA",
+  "hex": "8F5A3C",
+  "cmyk": "052069073015"
+ },
+ {
+  "index": "060",
+  "kanji": "宍",
+  "romaji": "SHISHI",
+  "hex": "F0A986",
+  "cmyk": "000047050000"
+ },
+ {
+  "index": "061",
+  "kanji": "宗伝唐茶",
+  "romaji": "SODENKARACHA",
+  "hex": "A0674B",
+  "cmyk": "048066070006"
+ },
+ {
+  "index": "062",
+  "kanji": "樺",
+  "romaji": "KABA",
+  "hex": "C1693C",
+  "cmyk": "026070078000"
+ },
+ {
+  "index": "063",
+  "kanji": "深支子",
+  "romaji": "KOKIKUCHINASHI",
+  "hex": "FB9966",
+  "cmyk": "000053065000"
+ },
+ {
+  "index": "064",
+  "kanji": "胡桃",
+  "romaji": "KURUMI",
+  "hex": "947A6D",
+  "cmyk": "051056057001"
+ },
+ {
+  "index": "065",
+  "kanji": "代赭",
+  "romaji": "TAISYA",
+  "hex": "A36336",
+  "cmyk": "038067082003"
+ },
+ {
+  "index": "066",
+  "kanji": "洗柿",
+  "romaji": "ARAIGAKI",
+  "hex": "E79460",
+  "cmyk": "000053067000"
+ },
+ {
+  "index": "067",
+  "kanji": "黄櫨染",
+  "romaji": "KOHROZEN",
+  "hex": "7D532C",
+  "cmyk": "055068078023"
+ },
+ {
+  "index": "068",
+  "kanji": "赤朽葉",
+  "romaji": "AKAKUCHIBA",
+  "hex": "C78550",
+  "cmyk": "005052070014"
+ },
+ {
+  "index": "069",
+  "kanji": "礪茶",
+  "romaji": "TONOCHA",
+  "hex": "985F2A",
+  "cmyk": "048066079007"
+ },
+ {
+  "index": "070",
+  "kanji": "赤白橡",
+  "romaji": "AKASHIROTSURUBAMI",
+  "hex": "E1A679",
+  "cmyk": "006042055000"
+ },
+ {
+  "index": "071",
+  "kanji": "煎茶",
+  "romaji": "SENCHA",
+  "hex": "855B32",
+  "cmyk": "055066075014"
+ },
+ {
+  "index": "072",
+  "kanji": "萱草",
+  "romaji": "KANZO",
+  "hex": "FC9F4D",
+  "cmyk": "000049072000"
+ },
+ {
+  "index": "073",
+  "kanji": "洒落柿",
+  "romaji": "SHAREGAKI",
+  "hex": "FFBA84",
+  "cmyk": "000036053000"
+ },
+ {
+  "index": "074",
+  "kanji": "紅鬱金",
+  "romaji": "BENIUKON",
+  "hex": "E98B2A",
+  "cmyk": "000052080000"
+ },
+ {
+  "index": "075",
+  "kanji": "梅染",
+  "romaji": "UMEZOME",
+  "hex": "E9A368",
+  "cmyk": "003045062000"
+ },
+ {
+  "index": "076",
+  "kanji": "枇杷茶",
+  "romaji": "BIWACHA",
+  "hex": "B17844",
+  "cmyk": "035058075000"
+ },
+ {
+  "index": "077",
+  "kanji": "丁子茶",
+  "romaji": "CHOJICHA",
+  "hex": "96632E",
+  "cmyk": "050061076009"
+ },
+ {
+  "index": "078",
+  "kanji": "憲法染",
+  "romaji": "KENPOHZOME",
+  "hex": "43341B",
+  "cmyk": "076071073047"
+ },
+ {
+  "index": "079",
+  "kanji": "琥珀",
+  "romaji": "KOHAKU",
+  "hex": "CA7A2C",
+  "cmyk": "020058085000"
+ },
+ {
+  "index": "080",
+  "kanji": "薄柿",
+  "romaji": "USUGAKI",
+  "hex": "ECB88A",
+  "cmyk": "000034052000"
+ },
+ {
+  "index": "081",
+  "kanji": "伽羅",
+  "romaji": "KYARA",
+  "hex": "78552B",
+  "cmyk": "058062072016"
+ },
+ {
+  "index": "082",
+  "kanji": "丁子染",
+  "romaji": "CHOJIZOME",
+  "hex": "B07736",
+  "cmyk": "036057079000"
+ },
+ {
+  "index": "083",
+  "kanji": "柴染",
+  "romaji": "FUSHIZOME",
+  "hex": "967249",
+  "cmyk": "050056071005"
+ },
+ {
+  "index": "084",
+  "kanji": "朽葉",
+  "romaji": "KUCHIBA",
+  "hex": "E2943B",
+  "cmyk": "007049080000"
+ },
+ {
+  "index": "085",
+  "kanji": "金茶",
+  "romaji": "KINCHA",
+  "hex": "C7802D",
+  "cmyk": "020056089000"
+ },
+ {
+  "index": "086",
+  "kanji": "狐",
+  "romaji": "KITSUNE",
+  "hex": "9B6E23",
+  "cmyk": "046057080004"
+ },
+ {
+  "index": "087",
+  "kanji": "煤竹",
+  "romaji": "SUSUTAKE",
+  "hex": "6E552F",
+  "cmyk": "062063073021"
+ },
+ {
+  "index": "088",
+  "kanji": "薄香",
+  "romaji": "USUKOH",
+  "hex": "EBB471",
+  "cmyk": "000034060000"
+ },
+ {
+  "index": "089",
+  "kanji": "砥粉",
+  "romaji": "TONOKO",
+  "hex": "D7B98E",
+  "cmyk": "005020038015"
+ },
+ {
+  "index": "090",
+  "kanji": "銀煤竹",
+  "romaji": "GINSUSUTAKE",
+  "hex": "82663A",
+  "cmyk": "054058076010"
+ },
+ {
+  "index": "091",
+  "kanji": "黄土",
+  "romaji": "OHDO",
+  "hex": "B68E55",
+  "cmyk": "031045066000"
+ },
+ {
+  "index": "092",
+  "kanji": "白茶",
+  "romaji": "SHIRACHA",
+  "hex": "BC9F77",
+  "cmyk": "032040057000"
+ },
+ {
+  "index": "093",
+  "kanji": "媚茶",
+  "romaji": "KOBICHA",
+  "hex": "876633",
+  "cmyk": "058059078014"
+ },
+ {
+  "index": "094",
+  "kanji": "黄唐茶",
+  "romaji": "KIGARACHA",
+  "hex": "C18A26",
+  "cmyk": "028048083000"
+ },
+ {
+  "index": "095",
+  "kanji": "山吹",
+  "romaji": "YAMABUKI",
+  "hex": "FFB11B",
+  "cmyk": "000037087000"
+ },
+ {
+  "index": "096",
+  "kanji": "山吹茶",
+  "romaji": "YAMABUKICHA",
+  "hex": "D19826",
+  "cmyk": "017044089000"
+ },
+ {
+  "index": "097",
+  "kanji": "櫨染",
+  "romaji": "HAJIZOME",
+  "hex": "DDA52D",
+  "cmyk": "008040083000"
+ },
+ {
+  "index": "098",
+  "kanji": "桑茶",
+  "romaji": "KUWACHA",
+  "hex": "C99833",
+  "cmyk": "025044083000"
+ },
+ {
+  "index": "099",
+  "kanji": "玉子",
+  "romaji": "TAMAGO",
+  "hex": "F9BF45",
+  "cmyk": "000029074000"
+ },
+ {
+  "index": "100",
+  "kanji": "白橡",
+  "romaji": "SHIROTSURUBAMI",
+  "hex": "DCB879",
+  "cmyk": "016030060000"
+ },
+ {
+  "index": "101",
+  "kanji": "黄橡",
+  "romaji": "KITSURUBAMI",
+  "hex": "BA9132",
+  "cmyk": "031044077000"
+ },
+ {
+  "index": "102",
+  "kanji": "玉蜀黍",
+  "romaji": "TAMAMOROKOSHI",
+  "hex": "E8B647",
+  "cmyk": "004029071000"
+ },
+ {
+  "index": "103",
+  "kanji": "花葉",
+  "romaji": "HANABA",
+  "hex": "F7C242",
+  "cmyk": "000025072000"
+ },
+ {
+  "index": "104",
+  "kanji": "生壁",
+  "romaji": "NAMAKABE",
+  "hex": "7D6C46",
+  "cmyk": "058056070008"
+ },
+ {
+  "index": "105",
+  "kanji": "鳥の子",
+  "romaji": "TORINOKO",
+  "hex": "DAC9A6",
+  "cmyk": "014020039000"
+ },
+ {
+  "index": "106",
+  "kanji": "浅黄",
+  "romaji": "USUKI",
+  "hex": "FAD689",
+  "cmyk": "000017053000"
+ },
+ {
+  "index": "107",
+  "kanji": "黄朽葉",
+  "romaji": "KIKUCHIBA",
+  "hex": "D9AB42",
+  "cmyk": "014033075000"
+ },
+ {
+  "index": "108",
+  "kanji": "梔子",
+  "romaji": "KUCHINASHI",
+  "hex": "F6C555",
+  "cmyk": "000025070000"
+ },
+ {
+  "index": "109",
+  "kanji": "籐黄",
+  "romaji": "TOHOH",
+  "hex": "FFC408",
+  "cmyk": "000025086000"
+ },
+ {
+  "index": "110",
+  "kanji": "鬱金",
+  "romaji": "UKON",
+  "hex": "EFBB24",
+  "cmyk": "003029088000"
+ },
+ {
+  "index": "111",
+  "kanji": "芥子",
+  "romaji": "KARASHI",
+  "hex": "CAAD5F",
+  "cmyk": "000016070027"
+ },
+ {
+  "index": "112",
+  "kanji": "肥後煤竹",
+  "romaji": "HIGOSUSUTAKE",
+  "hex": "8D742A",
+  "cmyk": "055053082007"
+ },
+ {
+  "index": "113",
+  "kanji": "利休白茶",
+  "romaji": "RIKYUSHIRACHA",
+  "hex": "B4A582",
+  "cmyk": "036033054000"
+ },
+ {
+  "index": "114",
+  "kanji": "灰汁",
+  "romaji": "AKU",
+  "hex": "877F6C",
+  "cmyk": "058051060001"
+ },
+ {
+  "index": "115",
+  "kanji": "利休茶",
+  "romaji": "RIKYUCHA",
+  "hex": "897D55",
+  "cmyk": "057050070003"
+ },
+ {
+  "index": "116",
+  "kanji": "路考茶",
+  "romaji": "ROKOHCHA",
+  "hex": "74673E",
+  "cmyk": "064057073010"
+ },
+ {
+  "index": "117",
+  "kanji": "菜種油",
+  "romaji": "NATANEYU",
+  "hex": "A28C37",
+  "cmyk": "046042084000"
+ },
+ {
+  "index": "118",
+  "kanji": "鶯茶",
+  "romaji": "UGUISUCHA",
+  "hex": "6C6024",
+  "cmyk": "064056078016"
+ },
+ {
+  "index": "119",
+  "kanji": "黄海松茶",
+  "romaji": "KIMIRUCHA",
+  "hex": "867835",
+  "cmyk": "057048078006"
+ },
+ {
+  "index": "120",
+  "kanji": "海松茶",
+  "romaji": "MIRUCHA",
+  "hex": "62592C",
+  "cmyk": "068059075022"
+ },
+ {
+  "index": "121",
+  "kanji": "刈安",
+  "romaji": "KARIYASU",
+  "hex": "E9CD4C",
+  "cmyk": "007015074000"
+ },
+ {
+  "index": "122",
+  "kanji": "菜の花",
+  "romaji": "NANOHANA",
+  "hex": "F7D94C",
+  "cmyk": "002011075000"
+ },
+ {
+  "index": "123",
+  "kanji": "黄蘗",
+  "romaji": "KIHADA",
+  "hex": "FBE251",
+  "cmyk": "000005073000"
+ },
+ {
+  "index": "124",
+  "kanji": "蒸栗",
+  "romaji": "MUSHIKURI",
+  "hex": "D9CD90",
+  "cmyk": "016015052000"
+ },
+ {
+  "index": "125",
+  "kanji": "青朽葉",
+  "romaji": "AOKUCHIBA",
+  "hex": "ADA142",
+  "cmyk": "038031076000"
+ },
+ {
+  "index": "126",
+  "kanji": "女郎花",
+  "romaji": "OMINAESHI",
+  "hex": "DDD23B",
+  "cmyk": "016009082000"
+ },
+ {
+  "index": "127",
+  "kanji": "鶸茶",
+  "romaji": "HIWACHA",
+  "hex": "A5A051",
+  "cmyk": "045033076000"
+ },
+ {
+  "index": "128",
+  "kanji": "鶸",
+  "romaji": "HIWA",
+  "hex": "BEC23F",
+  "cmyk": "032015085000"
+ },
+ {
+  "index": "129",
+  "kanji": "鶯",
+  "romaji": "UGUISU",
+  "hex": "6C6A2D",
+  "cmyk": "067054084014"
+ },
+ {
+  "index": "130",
+  "kanji": "柳茶",
+  "romaji": "YANAGICHA",
+  "hex": "939650",
+  "cmyk": "052037073000"
+ },
+ {
+  "index": "131",
+  "kanji": "苔",
+  "romaji": "KOKE",
+  "hex": "838A2D",
+  "cmyk": "062041083002"
+ },
+ {
+  "index": "132",
+  "kanji": "麹塵",
+  "romaji": "KIKUJIN",
+  "hex": "B1B479",
+  "cmyk": "037023063000"
+ },
+ {
+  "index": "133",
+  "kanji": "璃寛茶",
+  "romaji": "RIKANCHA",
+  "hex": "616138",
+  "cmyk": "072058073019"
+ },
+ {
+  "index": "134",
+  "kanji": "藍媚茶",
+  "romaji": "AIKOBICHA",
+  "hex": "4B4E2A",
+  "cmyk": "076061074030"
+ },
+ {
+  "index": "135",
+  "kanji": "海松",
+  "romaji": "MIRU",
+  "hex": "5B622E",
+  "cmyk": "072056078020"
+ },
+ {
+  "index": "136",
+  "kanji": "千歳茶",
+  "romaji": "SENSAICHA",
+  "hex": "4D5139",
+  "cmyk": "077061070030"
+ },
+ {
+  "index": "137",
+  "kanji": "梅幸茶",
+  "romaji": "BAIKOCHA",
+  "hex": "89916B",
+  "cmyk": "057038063000"
+ },
+ {
+  "index": "138",
+  "kanji": "鶸萌黄",
+  "romaji": "HIWAMOEGI",
+  "hex": "90B44B",
+  "cmyk": "056013077000"
+ },
+ {
+  "index": "139",
+  "kanji": "柳染",
+  "romaji": "YANAGIZOME",
+  "hex": "91AD70",
+  "cmyk": "056024065000"
+ },
+ {
+  "index": "140",
+  "kanji": "裏柳",
+  "romaji": "URAYANAGI",
+  "hex": "B5CAA0",
+  "cmyk": "036010045000"
+ },
+ {
+  "index": "141",
+  "kanji": "岩井茶",
+  "romaji": "IWAICHA",
+  "hex": "646A58",
+  "cmyk": "069052063007"
+ },
+ {
+  "index": "142",
+  "kanji": "萌黄",
+  "romaji": "MOEGI",
+  "hex": "7BA23F",
+  "cmyk": "070023086000"
+ },
+ {
+  "index": "143",
+  "kanji": "苗",
+  "romaji": "NAE",
+  "hex": "86C166",
+  "cmyk": "057001072000"
+ },
+ {
+  "index": "144",
+  "kanji": "柳煤竹",
+  "romaji": "YANAGISUSUTAKE",
+  "hex": "4A593D",
+  "cmyk": "076057070017"
+ },
+ {
+  "index": "145",
+  "kanji": "松葉",
+  "romaji": "MATSUBA",
+  "hex": "42602D",
+  "cmyk": "080055079020"
+ },
+ {
+  "index": "146",
+  "kanji": "青丹",
+  "romaji": "AONI",
+  "hex": "516E41",
+  "cmyk": "076051075012"
+ },
+ {
+  "index": "147",
+  "kanji": "薄青",
+  "romaji": "USUAO",
+  "hex": "91B493",
+  "cmyk": "057019052000"
+ },
+ {
+  "index": "148",
+  "kanji": "柳鼠",
+  "romaji": "YANAGINEZUMI",
+  "hex": "808F7C",
+  "cmyk": "061041053000"
+ },
+ {
+  "index": "149",
+  "kanji": "常磐",
+  "romaji": "TOKIWA",
+  "hex": "1B813E",
+  "cmyk": "082000078040"
+ },
+ {
+  "index": "150",
+  "kanji": "若竹",
+  "romaji": "WAKATAKE",
+  "hex": "5DAC81",
+  "cmyk": "068013059000"
+ },
+ {
+  "index": "151",
+  "kanji": "千歳緑",
+  "romaji": "CHITOSEMIDORI",
+  "hex": "36563C",
+  "cmyk": "083055069022"
+ },
+ {
+  "index": "152",
+  "kanji": "緑",
+  "romaji": "MIDORI",
+  "hex": "227D51",
+  "cmyk": "086036070000"
+ },
+ {
+  "index": "153",
+  "kanji": "白緑",
+  "romaji": "BYAKUROKU",
+  "hex": "A8D8B9",
+  "cmyk": "044000037000"
+ },
+ {
+  "index": "154",
+  "kanji": "老竹",
+  "romaji": "OITAKE",
+  "hex": "6A8372",
+  "cmyk": "071046060002"
+ },
+ {
+  "index": "155",
+  "kanji": "木賊",
+  "romaji": "TOKUSA",
+  "hex": "2D6D4B",
+  "cmyk": "086046070008"
+ },
+ {
+  "index": "156",
+  "kanji": "御納戸茶",
+  "romaji": "ONANDOCHA",
+  "hex": "465D4C",
+  "cmyk": "081060068022"
+ },
+ {
+  "index": "157",
+  "kanji": "緑青",
+  "romaji": "ROKUSYOH",
+  "hex": "24936E",
+  "cmyk": "083023063000"
+ },
+ {
+  "index": "158",
+  "kanji": "錆青磁",
+  "romaji": "SABISEIJI",
+  "hex": "86A697",
+  "cmyk": "058030045000"
+ },
+ {
+  "index": "159",
+  "kanji": "青竹",
+  "romaji": "AOTAKE",
+  "hex": "00896C",
+  "cmyk": "092028067000"
+ },
+ {
+  "index": "160",
+  "kanji": "ビロード",
+  "romaji": "VELUDO",
+  "hex": "096148",
+  "cmyk": "093054071020"
+ },
+ {
+  "index": "161",
+  "kanji": "虫襖",
+  "romaji": "MUSHIAO",
+  "hex": "20604F",
+  "cmyk": "089055067017"
+ },
+ {
+  "index": "162",
+  "kanji": "藍海松茶",
+  "romaji": "AIMIRUCHA",
+  "hex": "0F4C3A",
+  "cmyk": "089060067030"
+ },
+ {
+  "index": "163",
+  "kanji": "沈香茶",
+  "romaji": "TONOCHA2",
+  "hex": "4F726C",
+  "cmyk": "077050057004"
+ },
+ {
+  "index": "164",
+  "kanji": "青緑",
+  "romaji": "AOMIDORI",
+  "hex": "00AA90",
+  "cmyk": "088000053000"
+ },
+ {
+  "index": "165",
+  "kanji": "青磁",
+  "romaji": "SEIJI",
+  "hex": "69B0AC",
+  "cmyk": "061014034000"
+ },
+ {
+  "index": "166",
+  "kanji": "鉄",
+  "romaji": "TETSU",
+  "hex": "26453D",
+  "cmyk": "090063066030"
+ },
+ {
+  "index": "167",
+  "kanji": "水浅葱",
+  "romaji": "MIZUASAGI",
+  "hex": "66BAB7",
+  "cmyk": "068010033000"
+ },
+ {
+  "index": "168",
+  "kanji": "青碧",
+  "romaji": "SEIHEKI",
+  "hex": "268785",
+  "cmyk": "085035050000"
+ },
+ {
+  "index": "169",
+  "kanji": "錆鉄御納戸",
+  "romaji": "SABITETSUONANDO",
+  "hex": "405B55",
+  "cmyk": "083059060013"
+ },
+ {
+  "index": "170",
+  "kanji": "高麗納戸",
+  "romaji": "KORAINANDO",
+  "hex": "305A56",
+  "cmyk": "088058061015"
+ },
+ {
+  "index": "171",
+  "kanji": "白群",
+  "romaji": "BYAKUGUN",
+  "hex": "78C2C4",
+  "cmyk": "052000020000"
+ },
+ {
+  "index": "172",
+  "kanji": "御召茶",
+  "romaji": "OMESHICHA",
+  "hex": "376B6D",
+  "cmyk": "087054054005"
+ },
+ {
+  "index": "173",
+  "kanji": "瓶覗",
+  "romaji": "KAMENOZOKI",
+  "hex": "A5DEE4",
+  "cmyk": "042000011000"
+ },
+ {
+  "index": "174",
+  "kanji": "深川鼠",
+  "romaji": "FUKAGAWANEZUMI",
+  "hex": "77969A",
+  "cmyk": "063038040000"
+ },
+ {
+  "index": "175",
+  "kanji": "錆浅葱",
+  "romaji": "SABIASAGI",
+  "hex": "6699A1",
+  "cmyk": "066030034000"
+ },
+ {
+  "index": "176",
+  "kanji": "水",
+  "romaji": "MIZU",
+  "hex": "81C7D4",
+  "cmyk": "055006017000"
+ },
+ {
+  "index": "177",
+  "kanji": "浅葱",
+  "romaji": "ASAGI",
+  "hex": "33A6B8",
+  "cmyk": "082018027000"
+ },
+ {
+  "index": "178",
+  "kanji": "御納戸",
+  "romaji": "ONANDO",
+  "hex": "0C4842",
+  "cmyk": "092065062025"
+ },
+ {
+  "index": "179",
+  "kanji": "藍",
+  "romaji": "AI",
+  "hex": "0D5661",
+  "cmyk": "095063056017"
+ },
+ {
+  "index": "180",
+  "kanji": "新橋",
+  "romaji": "SHINBASHI",
+  "hex": "0089A7",
+  "cmyk": "095031030000"
+ },
+ {
+  "index": "181",
+  "kanji": "錆御納戸",
+  "romaji": "SABIONANDO",
+  "hex": "336774",
+  "cmyk": "087056052006"
+ },
+ {
+  "index": "182",
+  "kanji": "鉄御納戸",
+  "romaji": "TETSUONANDO",
+  "hex": "255359",
+  "cmyk": "090063059021"
+ },
+ {
+  "index": "183",
+  "kanji": "花浅葱",
+  "romaji": "HANAASAGI",
+  "hex": "1E88A8",
+  "cmyk": "090032023000"
+ },
+ {
+  "index": "184",
+  "kanji": "藍鼠",
+  "romaji": "AINEZUMI",
+  "hex": "566C73",
+  "cmyk": "078057052007"
+ },
+ {
+  "index": "185",
+  "kanji": "舛花",
+  "romaji": "MASUHANA",
+  "hex": "577C8A",
+  "cmyk": "078048042000"
+ },
+ {
+  "index": "186",
+  "kanji": "空",
+  "romaji": "SORA",
+  "hex": "58B2DC",
+  "cmyk": "072013007000"
+ },
+ {
+  "index": "187",
+  "kanji": "熨斗目花",
+  "romaji": "NOSHIMEHANA",
+  "hex": "2B5F75",
+  "cmyk": "092060047004"
+ },
+ {
+  "index": "188",
+  "kanji": "千草",
+  "romaji": "CHIGUSA",
+  "hex": "3A8FB7",
+  "cmyk": "083031017000"
+ },
+ {
+  "index": "189",
+  "kanji": "御召御納戸",
+  "romaji": "OMESHIONANDO",
+  "hex": "2E5C6E",
+  "cmyk": "090063051007"
+ },
+ {
+  "index": "190",
+  "kanji": "縹",
+  "romaji": "HANADA",
+  "hex": "006284",
+  "cmyk": "100060041002"
+ },
+ {
+  "index": "191",
+  "kanji": "勿忘草",
+  "romaji": "WASURENAGUSA",
+  "hex": "7DB9DE",
+  "cmyk": "052010000000"
+ },
+ {
+  "index": "192",
+  "kanji": "群青",
+  "romaji": "GUNJYO",
+  "hex": "51A8DD",
+  "cmyk": "067021000000"
+ },
+ {
+  "index": "193",
+  "kanji": "露草",
+  "romaji": "TSUYUKUSA",
+  "hex": "2EA9DF",
+  "cmyk": "073020000000"
+ },
+ {
+  "index": "194",
+  "kanji": "黒橡",
+  "romaji": "KUROTSURUBAMI",
+  "hex": "0B1013",
+  "cmyk": "092078064048"
+ },
+ {
+  "index": "195",
+  "kanji": "紺",
+  "romaji": "KON",
+  "hex": "0F2540",
+  "cmyk": "100085050024"
+ },
+ {
+  "index": "196",
+  "kanji": "褐",
+  "romaji": "KACHI",
+  "hex": "08192D",
+  "cmyk": "100086060045"
+ },
+ {
+  "index": "197",
+  "kanji": "瑠璃",
+  "romaji": "RURI",
+  "hex": "005CAF",
+  "cmyk": "097065000000"
+ },
+ {
+  "index": "198",
+  "kanji": "瑠璃紺",
+  "romaji": "RURIKON",
+  "hex": "0B346E",
+  "cmyk": "100085039004"
+ },
+ {
+  "index": "199",
+  "kanji": "紅碧",
+  "romaji": "BENIMIDORI",
+  "hex": "7B90D2",
+  "cmyk": "064044000000"
+ },
+ {
+  "index": "200",
+  "kanji": "藤鼠",
+  "romaji": "FUJINEZUMI",
+  "hex": "6E75A4",
+  "cmyk": "069056017000"
+ },
+ {
+  "index": "201",
+  "kanji": "鉄紺",
+  "romaji": "TETSUKON",
+  "hex": "261E47",
+  "cmyk": "080065000077"
+ },
+ {
+  "index": "202",
+  "kanji": "紺青",
+  "romaji": "KONJYO",
+  "hex": "113285",
+  "cmyk": "100085015000"
+ },
+ {
+  "index": "203",
+  "kanji": "紅掛花",
+  "romaji": "BENIKAKEHANA",
+  "hex": "4E4F97",
+  "cmyk": "082070014000"
+ },
+ {
+  "index": "204",
+  "kanji": "紺桔梗",
+  "romaji": "KONKIKYO",
+  "hex": "211E55",
+  "cmyk": "100090042012"
+ },
+ {
+  "index": "205",
+  "kanji": "藤",
+  "romaji": "FUJI",
+  "hex": "8B81C3",
+  "cmyk": "058052000000"
+ },
+ {
+  "index": "206",
+  "kanji": "二藍",
+  "romaji": "FUTAAI",
+  "hex": "70649A",
+  "cmyk": "072067021000"
+ },
+ {
+  "index": "207",
+  "kanji": "楝",
+  "romaji": "OUCHI",
+  "hex": "9B90C2",
+  "cmyk": "042042000000"
+ },
+ {
+  "index": "208",
+  "kanji": "藤紫",
+  "romaji": "FUJIMURASAKI",
+  "hex": "8A6BBE",
+  "cmyk": "058060000000"
+ },
+ {
+  "index": "209",
+  "kanji": "桔梗",
+  "romaji": "KIKYO",
+  "hex": "6A4C9C",
+  "cmyk": "075075010000"
+ },
+ {
+  "index": "210",
+  "kanji": "紫苑",
+  "romaji": "SHION",
+  "hex": "8F77B5",
+  "cmyk": "055058001000"
+ },
+ {
+  "index": "211",
+  "kanji": "滅紫",
+  "romaji": "MESSHI",
+  "hex": "533D5B",
+  "cmyk": "082080048015"
+ },
+ {
+  "index": "212",
+  "kanji": "薄",
+  "romaji": "USU",
+  "hex": "B28FCE",
+  "cmyk": "043051000000"
+ },
+ {
+  "index": "213",
+  "kanji": "半",
+  "romaji": "HASHITA",
+  "hex": "986DB2",
+  "cmyk": "055063000000"
+ },
+ {
+  "index": "214",
+  "kanji": "江戸紫",
+  "romaji": "EDOMURASAKI",
+  "hex": "77428D",
+  "cmyk": "060074000014"
+ },
+ {
+  "index": "215",
+  "kanji": "紫紺",
+  "romaji": "SHIKON",
+  "hex": "3C2F41",
+  "cmyk": "088084060045"
+ },
+ {
+  "index": "216",
+  "kanji": "深紫",
+  "romaji": "KOKIMURASAKI",
+  "hex": "4A225D",
+  "cmyk": "090093043016"
+ },
+ {
+  "index": "217",
+  "kanji": "菫",
+  "romaji": "SUMIRE",
+  "hex": "66327C",
+  "cmyk": "074083022000"
+ },
+ {
+  "index": "218",
+  "kanji": "紫",
+  "romaji": "MURASAKI",
+  "hex": "592C63",
+  "cmyk": "081087040007"
+ },
+ {
+  "index": "219",
+  "kanji": "菖蒲",
+  "romaji": "AYAME",
+  "hex": "6F3381",
+  "cmyk": "071087014000"
+ },
+ {
+  "index": "220",
+  "kanji": "藤煤竹",
+  "romaji": "FUJISUSUTAKE",
+  "hex": "574C57",
+  "cmyk": "075070057025"
+ },
+ {
+  "index": "221",
+  "kanji": "紅藤",
+  "romaji": "BENIFUJI",
+  "hex": "B481BB",
+  "cmyk": "038060000000"
+ },
+ {
+  "index": "222",
+  "kanji": "黒紅",
+  "romaji": "KUROBENI",
+  "hex": "3F2B36",
+  "cmyk": "086085064050"
+ },
+ {
+  "index": "223",
+  "kanji": "茄子紺",
+  "romaji": "NASUKON",
+  "hex": "572A3F",
+  "cmyk": "040073010073"
+ },
+ {
+  "index": "224",
+  "kanji": "葡萄鼠",
+  "romaji": "BUDOHNEZUMI",
+  "hex": "5E3D50",
+  "cmyk": "073077054017"
+ },
+ {
+  "index": "225",
+  "kanji": "鳩羽鼠",
+  "romaji": "HATOBANEZUMI",
+  "hex": "72636E",
+  "cmyk": "068064051006"
+ },
+ {
+  "index": "226",
+  "kanji": "杜若",
+  "romaji": "KAKITSUBATA",
+  "hex": "622954",
+  "cmyk": "077092048021"
+ },
+ {
+  "index": "227",
+  "kanji": "蒲葡",
+  "romaji": "EBIZOME",
+  "hex": "6D2E5B",
+  "cmyk": "071089048012"
+ },
+ {
+  "index": "228",
+  "kanji": "牡丹",
+  "romaji": "BOTAN",
+  "hex": "C1328E",
+  "cmyk": "025091008000"
+ },
+ {
+  "index": "229",
+  "kanji": "梅紫",
+  "romaji": "UMEMURASAKI",
+  "hex": "A8497A",
+  "cmyk": "045080037000"
+ },
+ {
+  "index": "230",
+  "kanji": "似紫",
+  "romaji": "NISEMURASAKI",
+  "hex": "562E37",
+  "cmyk": "075084062042"
+ },
+ {
+  "index": "231",
+  "kanji": "躑躅",
+  "romaji": "TSUTSUJI",
+  "hex": "E03C8A",
+  "cmyk": "000080003000"
+ },
+ {
+  "index": "232",
+  "kanji": "紫鳶",
+  "romaji": "MURASAKITOBI",
+  "hex": "60373E",
+  "cmyk": "070078061030"
+ },
+ {
+  "index": "233",
+  "kanji": "白練",
+  "romaji": "SHIRONERI",
+  "hex": "FCFAF2",
+  "cmyk": "000003011000"
+ },
+ {
+  "index": "234",
+  "kanji": "胡粉",
+  "romaji": "GOFUN",
+  "hex": "FFFFFB",
+  "cmyk": "000000002000"
+ },
+ {
+  "index": "235",
+  "kanji": "白鼠",
+  "romaji": "SHIRONEZUMI",
+  "hex": "BDC0BA",
+  "cmyk": "031023028000"
+ },
+ {
+  "index": "236",
+  "kanji": "銀鼠",
+  "romaji": "GINNEZUMI",
+  "hex": "91989F",
+  "cmyk": "052039036000"
+ },
+ {
+  "index": "237",
+  "kanji": "鉛",
+  "romaji": "NAMARI",
+  "hex": "787878",
+  "cmyk": "008000000073"
+ },
+ {
+  "index": "238",
+  "kanji": "灰",
+  "romaji": "HAI",
+  "hex": "828282",
+  "cmyk": "000000000070"
+ },
+ {
+  "index": "239",
+  "kanji": "素鼠",
+  "romaji": "SUNEZUMI",
+  "hex": "787D7B",
+  "cmyk": "065053053000"
+ },
+ {
+  "index": "240",
+  "kanji": "利休鼠",
+  "romaji": "RIKYUNEZUMI",
+  "hex": "707C74",
+  "cmyk": "066050054001"
+ },
+ {
+  "index": "241",
+  "kanji": "鈍",
+  "romaji": "NIBI",
+  "hex": "656765",
+  "cmyk": "005000000080"
+ },
+ {
+  "index": "242",
+  "kanji": "青鈍",
+  "romaji": "AONIBI",
+  "hex": "535953",
+  "cmyk": "078063062020"
+ },
+ {
+  "index": "243",
+  "kanji": "溝鼠",
+  "romaji": "DOBUNEZUMI",
+  "hex": "4F4F48",
+  "cmyk": "078065065030"
+ },
+ {
+  "index": "244",
+  "kanji": "紅消鼠",
+  "romaji": "BENIKESHINEZUMI",
+  "hex": "52433D",
+  "cmyk": "073069063030"
+ },
+ {
+  "index": "245",
+  "kanji": "藍墨茶",
+  "romaji": "AISUMICHA",
+  "hex": "373C38",
+  "cmyk": "086072068047"
+ },
+ {
+  "index": "246",
+  "kanji": "檳榔子染",
+  "romaji": "BINROJIZOME",
+  "hex": "3A3226",
+  "cmyk": "079072072050"
+ },
+ {
+  "index": "247",
+  "kanji": "消炭",
+  "romaji": "KESHIZUMI",
+  "hex": "434343",
+  "cmyk": "000000000088"
+ },
+ {
+  "index": "248",
+  "kanji": "墨",
+  "romaji": "SUMI",
+  "hex": "1C1C1C",
+  "cmyk": "092078073066"
+ },
+ {
+  "index": "249",
+  "kanji": "黒",
+  "romaji": "KURO",
+  "hex": "080808",
+  "cmyk": "091084074071"
+ },
+ {
+  "index": "250",
+  "kanji": "呂",
+  "romaji": "RO",
+  "hex": "0C0C0C",
+  "cmyk": "000000000100"
+ }
+]
